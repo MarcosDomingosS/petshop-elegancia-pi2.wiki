@@ -33,5 +33,3 @@ O protótipo estático do sistema **Pet Shop Elegância** foi concebido para val
 3. Na **Área do Cliente**, visualiza seus dados e pets cadastrados e segue para a tela de **Agendar**.
 4. Após preencher os dados na tela **Agendar**, acompanha o histórico e o status dos pedidos na tela **Meus Agendamentos**.
 ```[cite: 1, 2]
-
-Se quiser ajustar algum detalhe do que você colocou dentro de cada tela (por exemplo, se `cadastro.html` também faz login ou se `area-cliente.html` tem alguma seção extra), é só me falar!
