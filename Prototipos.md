@@ -1,17 +1,37 @@
-# Protótipos das Interfaces
+# Protótipo de Interfaces — Pet Shop Elegância
 
-Protótipo do sistema de gestão com identidade azul/branca ("Elegância Pet Shop System"), usuário *Admin*, menu lateral com: Dashboard, Clientes, Pets, Agendamentos, Produtos, Vendas e Financeiro.
+## Visão Geral
+O protótipo estático do sistema **Pet Shop Elegância** foi concebido para validar a identidade visual, a organização das informações e o fluxo de navegação entre as principais telas previstas no modelo conceitual de dados.
 
-> 💡 Adicione as capturas de tela em `wiki/images/` e referencie com `![descrição](images/arquivo.png)`.
+* **Ferramentas utilizadas:** Google Stitch (concepção das interfaces), HTML5, CSS3 e Vite (estruturação e build do webapp estático).
+* **Dados apresentados:** Fictícios/demonstrativos, alinhados às entidades documentadas no modelo conceitual (`CLIENTE`, `PET`, `SERVICO`, `UNIDADE`, `FUNCIONARIO` e `AGENDAMENTO`).
 
-> ⚠️ **Escopo:** o foco da entrega é **Agendamentos** (e área pública). Dashboard, Produtos, Vendas e Financeiro representam a visão de evolução do sistema.
+---
 
-| Tela | Descrição |
-|---|---|
-| **Dashboard** | Totais de clientes, pets, agendamentos do dia e vendas do mês; próximos atendimentos; desempenho comparado ao mês anterior. |
-| **Gerenciamento de Clientes** | Lista com busca por nome, CPF ou telefone; contato, endereço e status (ativo/inativo); editar e excluir. |
-| **Pets** | Cards com foto, espécie, raça, idade, peso, tutor e observações; pets com restrições de comportamento têm aviso em destaque. |
-| **Agendamentos** | Agenda do dia com filtro por data; horário, pet, cliente, serviço e status (confirmado/pendente); ações confirmar/cancelar; estatísticas do dia. |
-| **Produtos** | Tabela de estoque com alerta automático abaixo do mínimo; registro de entradas e saídas. |
-| **Vendas (PDV)** | Seleção de produtos, carrinho, desconto e forma de pagamento. |
-| **Financeiro** | Receita total, vendas por categoria, ticket médio, formas de pagamento, gráfico mensal e transações recentes. |
+## Telas do Protótipo
+
+1. **Página Inicial (`inicial.html` / `App.vue`)**
+   * **Objetivo:** Apresentar o Pet Shop Elegância, destacar os principais serviços oferecidos (banho, tosa, consultas), exibir informações das unidades e servir como ponto de entrada para o fluxo de navegação.
+
+2. **Cadastro / Acesso (`cadastro.html`)**
+   * **Objetivo:** Simular o registro de novos tutores (`CLIENTE` / `USUARIO`) com campos demonstrativos (nome, CPF, e-mail, telefone e endereço) e o acesso à plataforma.
+
+3. **Área do Cliente (`area-cliente.html`)**
+   * **Objetivo:** Exibir o perfil do tutor autenticado e a listagem dos seus animais cadastrados (`PET`), apresentando nome, espécie, raça, data de nascimento e observações, além de atalhos para gerenciar pets e solicitar atendimentos.
+
+4. **Novo Agendamento (`agendar.html`)**
+   * **Objetivo:** Disponibilizar o formulário demonstrativo para marcação de serviços (`AGENDAMENTO`), permitindo selecionar o pet, o serviço desejado, a unidade de atendimento, o profissional responsável e a data/horário.
+
+5. **Meus Agendamentos (`agendamentos.html`)**
+   * **Objetivo:** Listar os agendamentos realizados pelo cliente, exibindo detalhes do atendimento (pet, serviço, unidade, profissional, data/hora) e o status atual (ex.: *Confirmado*, *Pendente*, *Concluído*).
+
+---
+
+## Fluxo de Navegação
+1. O usuário acessa a **Página Inicial** para conhecer os serviços e unidades.
+2. A partir do menu principal ou dos botões de ação, pode realizar seu **Cadastro** ou acessar a **Área do Cliente**.
+3. Na **Área do Cliente**, visualiza seus dados e pets cadastrados e segue para a tela de **Agendar**.
+4. Após preencher os dados na tela **Agendar**, acompanha o histórico e o status dos pedidos na tela **Meus Agendamentos**.
+```[cite: 1, 2]
+
+Se quiser ajustar algum detalhe do que você colocou dentro de cada tela (por exemplo, se `cadastro.html` também faz login ou se `area-cliente.html` tem alguma seção extra), é só me falar!
