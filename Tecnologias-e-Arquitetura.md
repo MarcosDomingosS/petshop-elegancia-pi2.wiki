@@ -4,13 +4,13 @@
 
 * Vue 3
 * Vite
-* HTML e CSS (interfaces concebidas no Google Stitch)
+* HTML e CSS
 * JavaScript
 
 ## Hospedagem e publicação
 
 * GitHub Pages
-* GitHub Actions (deploy automático a cada push na `main`)
+* GitHub Actions
 
 ## Back-End e Banco de Dados (próximas etapas)
 
