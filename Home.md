@@ -12,7 +12,7 @@ Plataforma web (Internet, Intranet e Extranet) para a **Elegância Pet Shop**, c
 | **Problema** | Agendamentos e controle de clientes feitos manualmente via WhatsApp/Instagram |
 | **Solução** | Site institucional + agendamento online + painel interno para a equipe |
 | **Público-alvo** | Proprietários de pet shops de pequeno e médio porte |
-| **Stack** | HTML, CSS, JavaScript (front-end) · Java (back-end) · SQL Server (banco) |
+| **Stack** | Vue 3 + Vite · back-end e banco de dados previstos para as próximas etapas |
 
 ## Navegação
 
