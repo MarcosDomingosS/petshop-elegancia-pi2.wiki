@@ -1,5 +1,3 @@
-# Protótipo de Interfaces — Pet Shop Elegância
-
 ## Visão Geral
 O protótipo estático do sistema **Pet Shop Elegância** foi concebido para validar a identidade visual, a organização das informações e o fluxo de navegação entre as principais telas previstas no modelo conceitual de dados.
 
